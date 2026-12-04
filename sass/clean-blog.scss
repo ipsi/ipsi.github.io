@@ -59,3 +59,5 @@ table td, table th {
 .large-image img {
   max-width: 100%;
 }
+// Zola 0.22+ (Giallo) wraps each highlighted code line in .giallo-l
+.giallo-l { display: inline-block; min-height: 1lh; width: 100%; }
