@@ -1,4 +1,4 @@
 {% extends "zola-clean-blog/templates/index.html" %}
 {% block copyright %}
-Copyright &copy; Andrew Thorburn. 2018-2023
+Copyright &copy; Andrew Thorburn. 2018-{{ now() | date(format="%Y") }}
 {% endblock copyright %}
