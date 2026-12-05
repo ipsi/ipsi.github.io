@@ -18,6 +18,7 @@ browser.
 </noscript>
 
 <form id="contactme" class="contact-me" 
+    method="post"
     enctype="application/x-www-form-urlencoded" 
     action="https://mailgun-contact-form.fly.dev/">
     <fieldset>
@@ -29,6 +30,10 @@ browser.
         <input id="subject" type="text" name="title">
         <label for="message">Message</label>
         <textarea id="message" name="body"></textarea>
+        <div class="hp" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" type="text" name="website" tabindex="-1" autocomplete="off">
+        </div>
         <input type="submit">
     </fieldset>
 </form>

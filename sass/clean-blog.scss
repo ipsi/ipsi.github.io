@@ -54,6 +54,12 @@ table td, table th {
     width: 25rem;
     height: 20rem;
   }
+
+  // Honeypot: off-screen for people, still filled in by bots
+  .hp {
+    position: absolute;
+    left: -9999px;
+  }
 }
 
 .large-image img {
